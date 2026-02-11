@@ -1,0 +1,47 @@
+[OTP] Session ngy7lb generated. OTP: 973287
+POST /auth/login -> 200 (2ms)
+POST /auth/verify-otp
+POST /auth/verify-otp -> 200 (1ms)
+POST /auth/token
+POST /auth/token -> 200 (3ms)
+POST /auth/token
+POST /auth/token -> 200 (2ms)
+GET /protected
+GET /protected -> 200 (2ms)
+
+
+
+
+
+
+Step 1: LOGIN
+
+
+[OTP] Session ngy7lb generated. OTP: 973287
+Response:
+{
+  "message": "OTP sent",
+  "loginSessionId": "ngy71b"
+}
+
+step2: VERIFY OTP
+STEP 2: VERIFY OTP
+
+Response:
+{
+  "message": "OTP verified",
+  "sessionId": "ngy71b"
+}
+
+STEP 3: GET TOKEN
+
+Response:
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJhaXRpbGFrMTIxMkBnbWFpbC5jb20iLCJzZXNzaW9uSWQiOiJuZ3k3bGIiLCJpYXQiOjE3NzA4MzY0MTksImV4cCI6MTc3MDgzNzMxOX0.ZcvWpltvgCW-7V1a-yYVTUpL50BMJQ2FedrdSFjp8Lc",
+  
+}
+
+STEP 4: PROTECTED ROUTE
+
+Response:
+{"message":"Access granted","user":{"email":"raitilak1212@gmail.com","sessionId":"ngy7lb","iat":1770836419,"exp":1770837319},"success_flag":"FLAG-cmFpdGlsYWsxMjEyQGdtYWlsLmNvbV9DT01QTEVURURfQVNTSUdOTUVOVA=="}
